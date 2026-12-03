@@ -30,7 +30,7 @@ A mission carries the answer to what is being looked for. The operator selects t
 From there:
 
 - Operators get events pushed as they happen, rather than on a refresh. They acknowledge an event, review the clip attached to the detection behind it, and replay the flight afterwards.
-- Access is role based across viewer, operator and administrator, with an organisation-admin tier above those. The same rules hold on reads and on the live socket. One organisation cannot see another's telemetry, missions or media.
+- Access is role based across four levels: viewer, analyst, operator and administrator, with a platform administrator above those. The same rules hold on reads and on the live socket. One organisation cannot see another's telemetry, missions or media.
 - Security-relevant actions are written to an audit log that can be queried, so an incident review does not depend on application output.
 - The platform ships with its own documentation: the field-to-platform contract for each payload type, the API for each category, the role model, and the audit schema.
 

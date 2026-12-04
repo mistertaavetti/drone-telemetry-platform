@@ -1,4 +1,4 @@
-# the client: Real-Time Drone Intelligence Platform
+# Real-Time Drone Telemetry Platform
 
 > Case study: a three-component platform for AI-assisted drone operations: edge object detection, real-time telemetry ingestion, and a live operations dashboard.
 > **Status: in alpha.** Staging and production environments are live; the code is proprietary and this repo documents the build.
@@ -7,7 +7,7 @@
 
 ## The business
 
-the client flies surveillance and aerial imagery missions for clients who need to know what is happening on the ground. Operators work from a controller, aircraft carry the cameras, and a mission is planned and flown. What the client buys is what the flight can tell them: a site watched, a route covered, a thing on the ground found and confirmed while it still matters.
+The operator flies surveillance and aerial imagery missions for clients who need to know what is happening on the ground. Operators work from a controller, aircraft carry the cameras, and a mission is planned and flown. What the client buys is what the flight can tell them: a site watched, a route covered, a thing on the ground found and confirmed while it still matters.
 
 ## What was missing
 
